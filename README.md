@@ -52,3 +52,7 @@ MIT. See [LICENSE](LICENSE).
 ## Browser demo
 
 Open `index.html` locally in a browser for an independent JavaScript quiz demo with six original questions, English/Telugu selection, feedback, score and progress. No server is needed. Changing subject or language restarts the quiz. To host it, enable GitHub Pages from Settings → Pages, main branch, root folder.
+
+### Learning tools
+
+The browser demo now supports local aggregate quiz history (clearable), a dark-mode toggle, custom four-option question creation, and JSON import/export (1–200 questions, 500 KB import limit). Custom questions retain their original language. No student names or server storage are required. Export custom banks before closing the page; they are held in memory. Built-in content remains a small sample, not a complete curriculum.
