@@ -48,3 +48,7 @@ Issues and pull requests with improvements and tests are welcome. See [CONTRIBUT
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Browser demo
+
+Open `index.html` locally in a browser for an independent JavaScript quiz demo with six original questions, English/Telugu selection, feedback, score and progress. No server is needed. Changing subject or language restarts the quiz. To host it, enable GitHub Pages from Settings → Pages, main branch, root folder.
