@@ -56,3 +56,7 @@ Open `index.html` locally in a browser for an independent JavaScript quiz demo w
 ### Learning tools
 
 The browser demo now supports local aggregate quiz history (clearable), a dark-mode toggle, custom four-option question creation, and JSON import/export (1–200 questions, 500 KB import limit). Custom questions retain their original language. No student names or server storage are required. Export custom banks before closing the page; they are held in memory. Built-in content remains a small sample, not a complete curriculum.
+
+## Learning Studio (v0.4)
+
+Open `studio.html` for a responsive dashboard with 18 original English sample questions across six topics and suggested class levels 8–10. Filter by subject and topic, practice with immediate feedback or test with delayed feedback, review latest incorrect answers, and export or clear browser-local progress. The original bilingual quiz and custom-bank editor remain available separately. Studio analytics retain the most recent 3,000 answers; session count is cumulative. This is not a full verified curriculum or AI-powered tutor. No backend or API key required.
