@@ -1,0 +1,26 @@
+[
+  {
+    "id": "math-01",
+    "prompt": "What is 6 multiplied by 7?",
+    "options": [
+      "36",
+      "42",
+      "48",
+      "56"
+    ],
+    "answer_index": 1,
+    "explanation": "6 groups of 7 make 42."
+  },
+  {
+    "id": "science-01",
+    "prompt": "Which gas do plants absorb during photosynthesis?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon dioxide",
+      "Helium"
+    ],
+    "answer_index": 2,
+    "explanation": "Plants take in carbon dioxide during photosynthesis."
+  }
+]
